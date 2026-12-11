@@ -104,6 +104,8 @@ The model detected approximately 56% of the actual high-damage events, but only 
 
 Alternatively, open [`main_notebook.ipynb`](main_notebook.ipynb) in VS Code or Jupyter, select the environment created above, and use Restart Kernel and Run All. No manual edits to the dataset path or model settings should be necessary.
 
+**Reproducibility verification:** The final repository was cloned into a separate directory and tested using a newly created Python 3.14.7 virtual environment. All required dependencies were installed from `requirements.txt`, and `main_notebook.ipynb` was executed from beginning to end without manual code modifications. The reproduced results matched the original reported metrics, including a high-damage F1-score of 0.40 and a ROC-AUC of 0.6489562283828683.
+
 ## Ethics, risks and limitations
 
 - **Leakage:** Reported damage, final path length, width, duration and ending coordinates were excluded as predictors because they are not fully available at tornado onset. The test years were reserved for final evaluation. Some reported onset coordinates and WFO fields may also be revised after the event; their real-time availability would need verification before deployment.
